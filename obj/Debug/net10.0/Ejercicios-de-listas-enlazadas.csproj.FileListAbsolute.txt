@@ -1,0 +1,14 @@
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\bin\Debug\net10.0\Ejercicios-de-listas-enlazadas.exe
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\bin\Debug\net10.0\Ejercicios-de-listas-enlazadas.deps.json
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\bin\Debug\net10.0\Ejercicios-de-listas-enlazadas.runtimeconfig.json
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\bin\Debug\net10.0\Ejercicios-de-listas-enlazadas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\bin\Debug\net10.0\Ejercicios-de-listas-enlazadas.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.AssemblyInfoInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.AssemblyInfo.cs
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\refint\Ejercicios-de-listas-enlazadas.dll
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.pdb
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\Ejercicios-de-listas-enlazadas.genruntimeconfig.cache
+C:\Users\Windows\Documents\PROGRAMAS #C\Ejercicios-de-listas-enlazadas\obj\Debug\net10.0\ref\Ejercicios-de-listas-enlazadas.dll
